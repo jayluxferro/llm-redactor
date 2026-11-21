@@ -754,7 +754,7 @@ make install-hooks
 
 ## License
 
-MIT
+MIT. See [LICENSE](LICENSE).
 
 ## Citation
 
